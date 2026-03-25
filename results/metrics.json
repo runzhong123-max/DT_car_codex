@@ -1,0 +1,24 @@
+[
+  {
+    "setting": "unpruned",
+    "train_accuracy": 1.0,
+    "train_macro_f1": 1.0,
+    "val_accuracy": 0.9364161849710982,
+    "val_macro_f1": 0.807511435821668,
+    "test_accuracy": 0.9277456647398844,
+    "test_macro_f1": 0.833392109982068,
+    "depth": 6,
+    "leaves": 208
+  },
+  {
+    "setting": "accuracy_strict",
+    "train_accuracy": 0.997104247104247,
+    "train_macro_f1": 0.9978433982268944,
+    "val_accuracy": 0.9393063583815029,
+    "val_macro_f1": 0.8094737214770978,
+    "test_accuracy": 0.9277456647398844,
+    "test_macro_f1": 0.8329733827493262,
+    "depth": 6,
+    "leaves": 202
+  }
+]

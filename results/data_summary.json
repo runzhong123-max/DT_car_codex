@@ -1,0 +1,107 @@
+{
+  "n_samples": 1728,
+  "n_features": 6,
+  "missing_values_per_column": {
+    "buying": 0,
+    "maint": 0,
+    "doors": 0,
+    "persons": 0,
+    "lug_boot": 0,
+    "safety": 0,
+    "class": 0
+  },
+  "duplicated_rows": 0,
+  "class_distribution": {
+    "acc": 384,
+    "good": 69,
+    "unacc": 1210,
+    "vgood": 65
+  },
+  "unique_values_per_column": {
+    "buying": {
+      "count": 4,
+      "values": [
+        "high",
+        "low",
+        "med",
+        "vhigh"
+      ]
+    },
+    "maint": {
+      "count": 4,
+      "values": [
+        "high",
+        "low",
+        "med",
+        "vhigh"
+      ]
+    },
+    "doors": {
+      "count": 4,
+      "values": [
+        "2",
+        "3",
+        "4",
+        "5more"
+      ]
+    },
+    "persons": {
+      "count": 3,
+      "values": [
+        "2",
+        "4",
+        "more"
+      ]
+    },
+    "lug_boot": {
+      "count": 3,
+      "values": [
+        "big",
+        "med",
+        "small"
+      ]
+    },
+    "safety": {
+      "count": 3,
+      "values": [
+        "high",
+        "low",
+        "med"
+      ]
+    },
+    "class": {
+      "count": 4,
+      "values": [
+        "acc",
+        "good",
+        "unacc",
+        "vgood"
+      ]
+    }
+  },
+  "split_sizes": {
+    "train": 1036,
+    "val": 346,
+    "test": 346
+  },
+  "split_class_distribution": {
+    "train": {
+      "acc": 230,
+      "good": 41,
+      "unacc": 726,
+      "vgood": 39
+    },
+    "val": {
+      "acc": 77,
+      "good": 14,
+      "unacc": 242,
+      "vgood": 13
+    },
+    "test": {
+      "acc": 77,
+      "good": 14,
+      "unacc": 242,
+      "vgood": 13
+    }
+  }
+}

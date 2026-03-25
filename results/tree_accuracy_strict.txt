@@ -1,0 +1,575 @@
+Node(split_feature=safety, prediction=unacc, depth=0, n_samples=1036, children=['high', 'low', 'med'])
+  [branch=high]
+    Node(split_feature=persons, prediction=unacc, depth=1, n_samples=359, children=['2', '4', 'more'])
+    [branch=2]
+      Leaf(prediction=unacc, depth=2, n_samples=121)
+    [branch=4]
+      Node(split_feature=buying, prediction=acc, depth=2, n_samples=108, children=['high', 'low', 'med', 'vhigh'])
+      [branch=high]
+        Node(split_feature=maint, prediction=acc, depth=3, n_samples=27, children=['high', 'low', 'med', 'vhigh'])
+        [branch=high]
+          Leaf(prediction=acc, depth=4, n_samples=4)
+        [branch=low]
+          Leaf(prediction=acc, depth=4, n_samples=9)
+        [branch=med]
+          Leaf(prediction=acc, depth=4, n_samples=9)
+        [branch=vhigh]
+          Leaf(prediction=unacc, depth=4, n_samples=5)
+      [branch=low]
+        Node(split_feature=maint, prediction=acc, depth=3, n_samples=28, children=['high', 'low', 'med', 'vhigh'])
+        [branch=high]
+          Node(split_feature=lug_boot, prediction=acc, depth=4, n_samples=8, children=['big', 'med', 'small'])
+          [branch=big]
+            Leaf(prediction=vgood, depth=5, n_samples=2)
+          [branch=med]
+            Node(split_feature=doors, prediction=acc, depth=5, n_samples=3, children=['2', '3', '5more'])
+            [branch=2]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+            [branch=3]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+            [branch=5more]
+              Leaf(prediction=vgood, depth=6, n_samples=1)
+          [branch=small]
+            Leaf(prediction=acc, depth=5, n_samples=3)
+        [branch=low]
+          Node(split_feature=lug_boot, prediction=good, depth=4, n_samples=6, children=['big', 'med', 'small'])
+          [branch=big]
+            Leaf(prediction=vgood, depth=5, n_samples=2)
+          [branch=med]
+            Leaf(prediction=good, depth=5, n_samples=2)
+          [branch=small]
+            Leaf(prediction=good, depth=5, n_samples=2)
+        [branch=med]
+          Node(split_feature=lug_boot, prediction=good, depth=4, n_samples=8, children=['big', 'med', 'small'])
+          [branch=big]
+            Leaf(prediction=vgood, depth=5, n_samples=2)
+          [branch=med]
+            Node(split_feature=doors, prediction=vgood, depth=5, n_samples=3, children=['2', '4', '5more'])
+            [branch=2]
+              Leaf(prediction=good, depth=6, n_samples=1)
+            [branch=4]
+              Leaf(prediction=vgood, depth=6, n_samples=1)
+            [branch=5more]
+              Leaf(prediction=vgood, depth=6, n_samples=1)
+          [branch=small]
+            Leaf(prediction=good, depth=5, n_samples=3)
+        [branch=vhigh]
+          Leaf(prediction=acc, depth=4, n_samples=6)
+      [branch=med]
+        Node(split_feature=maint, prediction=acc, depth=3, n_samples=31, children=['high', 'low', 'med', 'vhigh'])
+        [branch=high]
+          Leaf(prediction=acc, depth=4, n_samples=10)
+        [branch=low]
+          Node(split_feature=lug_boot, prediction=good, depth=4, n_samples=8, children=['big', 'med', 'small'])
+          [branch=big]
+            Leaf(prediction=vgood, depth=5, n_samples=3)
+          [branch=med]
+            Leaf(prediction=good, depth=5, n_samples=2)
+          [branch=small]
+            Leaf(prediction=good, depth=5, n_samples=3)
+        [branch=med]
+          Node(split_feature=doors, prediction=acc, depth=4, n_samples=6, children=['2', '4', '5more'])
+          [branch=2]
+            Leaf(prediction=acc, depth=5, n_samples=2)
+          [branch=4]
+            Leaf(prediction=vgood, depth=5, n_samples=2)
+          [branch=5more]
+            Node(split_feature=lug_boot, prediction=acc, depth=5, n_samples=2, children=['med', 'small'])
+            [branch=med]
+              Leaf(prediction=vgood, depth=6, n_samples=1)
+            [branch=small]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+        [branch=vhigh]
+          Leaf(prediction=acc, depth=4, n_samples=7)
+      [branch=vhigh]
+        Node(split_feature=maint, prediction=unacc, depth=3, n_samples=22, children=['high', 'low', 'med', 'vhigh'])
+        [branch=high]
+          Leaf(prediction=unacc, depth=4, n_samples=9)
+        [branch=low]
+          Leaf(prediction=acc, depth=4, n_samples=4)
+        [branch=med]
+          Leaf(prediction=acc, depth=4, n_samples=6)
+        [branch=vhigh]
+          Leaf(prediction=unacc, depth=4, n_samples=3)
+    [branch=more]
+      Node(split_feature=buying, prediction=acc, depth=2, n_samples=130, children=['high', 'low', 'med', 'vhigh'])
+      [branch=high]
+        Node(split_feature=maint, prediction=acc, depth=3, n_samples=36, children=['high', 'low', 'med', 'vhigh'])
+        [branch=high]
+          Node(split_feature=doors, prediction=acc, depth=4, n_samples=8, children=['2', '3', '4', '5more'])
+          [branch=2]
+            Node(split_feature=lug_boot, prediction=acc, depth=5, n_samples=2, children=['med', 'small'])
+            [branch=med]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+            [branch=small]
+              Leaf(prediction=unacc, depth=6, n_samples=1)
+          [branch=3]
+            Leaf(prediction=acc, depth=5, n_samples=1)
+          [branch=4]
+            Leaf(prediction=acc, depth=5, n_samples=3)
+          [branch=5more]
+            Leaf(prediction=acc, depth=5, n_samples=2)
+        [branch=low]
+          Node(split_feature=doors, prediction=acc, depth=4, n_samples=11, children=['2', '3', '4', '5more'])
+          [branch=2]
+            Node(split_feature=lug_boot, prediction=acc, depth=5, n_samples=3, children=['big', 'med', 'small'])
+            [branch=big]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+            [branch=med]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+            [branch=small]
+              Leaf(prediction=unacc, depth=6, n_samples=1)
+          [branch=3]
+            Leaf(prediction=acc, depth=5, n_samples=3)
+          [branch=4]
+            Leaf(prediction=acc, depth=5, n_samples=2)
+          [branch=5more]
+            Leaf(prediction=acc, depth=5, n_samples=3)
+        [branch=med]
+          Node(split_feature=lug_boot, prediction=acc, depth=4, n_samples=9, children=['big', 'med', 'small'])
+          [branch=big]
+            Leaf(prediction=acc, depth=5, n_samples=3)
+          [branch=med]
+            Leaf(prediction=acc, depth=5, n_samples=3)
+          [branch=small]
+            Node(split_feature=doors, prediction=acc, depth=5, n_samples=3, children=['2', '3', '4'])
+            [branch=2]
+              Leaf(prediction=unacc, depth=6, n_samples=1)
+            [branch=3]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+            [branch=4]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+        [branch=vhigh]
+          Leaf(prediction=unacc, depth=4, n_samples=8)
+      [branch=low]
+        Node(split_feature=lug_boot, prediction=vgood, depth=3, n_samples=31, children=['big', 'med', 'small'])
+        [branch=big]
+          Node(split_feature=maint, prediction=vgood, depth=4, n_samples=12, children=['high', 'low', 'med', 'vhigh'])
+          [branch=high]
+            Leaf(prediction=vgood, depth=5, n_samples=1)
+          [branch=low]
+            Leaf(prediction=vgood, depth=5, n_samples=4)
+          [branch=med]
+            Leaf(prediction=vgood, depth=5, n_samples=4)
+          [branch=vhigh]
+            Leaf(prediction=acc, depth=5, n_samples=3)
+        [branch=med]
+          Node(split_feature=doors, prediction=vgood, depth=4, n_samples=10, children=['2', '3', '4', '5more'])
+          [branch=2]
+            Node(split_feature=maint, prediction=good, depth=5, n_samples=3, children=['low', 'med', 'vhigh'])
+            [branch=low]
+              Leaf(prediction=good, depth=6, n_samples=1)
+            [branch=med]
+              Leaf(prediction=good, depth=6, n_samples=1)
+            [branch=vhigh]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+          [branch=3]
+            Leaf(prediction=vgood, depth=5, n_samples=3)
+          [branch=4]
+            Leaf(prediction=vgood, depth=5, n_samples=2)
+          [branch=5more]
+            Leaf(prediction=vgood, depth=5, n_samples=2)
+        [branch=small]
+          Node(split_feature=doors, prediction=good, depth=4, n_samples=9, children=['2', '3', '4', '5more'])
+          [branch=2]
+            Leaf(prediction=unacc, depth=5, n_samples=3)
+          [branch=3]
+            Leaf(prediction=good, depth=5, n_samples=1)
+          [branch=4]
+            Node(split_feature=maint, prediction=acc, depth=5, n_samples=4, children=['high', 'low', 'med', 'vhigh'])
+            [branch=high]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+            [branch=low]
+              Leaf(prediction=good, depth=6, n_samples=1)
+            [branch=med]
+              Leaf(prediction=good, depth=6, n_samples=1)
+            [branch=vhigh]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+          [branch=5more]
+            Leaf(prediction=good, depth=5, n_samples=1)
+      [branch=med]
+        Node(split_feature=maint, prediction=acc, depth=3, n_samples=30, children=['high', 'low', 'med', 'vhigh'])
+        [branch=high]
+          Node(split_feature=lug_boot, prediction=acc, depth=4, n_samples=9, children=['big', 'med', 'small'])
+          [branch=big]
+            Leaf(prediction=acc, depth=5, n_samples=2)
+          [branch=med]
+            Leaf(prediction=acc, depth=5, n_samples=4)
+          [branch=small]
+            Node(split_feature=doors, prediction=acc, depth=5, n_samples=3, children=['2', '4', '5more'])
+            [branch=2]
+              Leaf(prediction=unacc, depth=6, n_samples=1)
+            [branch=4]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+            [branch=5more]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+        [branch=low]
+          Node(split_feature=lug_boot, prediction=vgood, depth=4, n_samples=7, children=['big', 'med', 'small'])
+          [branch=big]
+            Leaf(prediction=vgood, depth=5, n_samples=2)
+          [branch=med]
+            Node(split_feature=doors, prediction=vgood, depth=5, n_samples=3, children=['2', '4', '5more'])
+            [branch=2]
+              Leaf(prediction=good, depth=6, n_samples=1)
+            [branch=4]
+              Leaf(prediction=vgood, depth=6, n_samples=1)
+            [branch=5more]
+              Leaf(prediction=vgood, depth=6, n_samples=1)
+          [branch=small]
+            Node(split_feature=doors, prediction=good, depth=5, n_samples=2, children=['2', '5more'])
+            [branch=2]
+              Leaf(prediction=unacc, depth=6, n_samples=1)
+            [branch=5more]
+              Leaf(prediction=good, depth=6, n_samples=1)
+        [branch=med]
+          Node(split_feature=lug_boot, prediction=vgood, depth=4, n_samples=7, children=['big', 'med', 'small'])
+          [branch=big]
+            Leaf(prediction=vgood, depth=5, n_samples=2)
+          [branch=med]
+            Node(split_feature=doors, prediction=vgood, depth=5, n_samples=3, children=['2', '4', '5more'])
+            [branch=2]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+            [branch=4]
+              Leaf(prediction=vgood, depth=6, n_samples=1)
+            [branch=5more]
+              Leaf(prediction=vgood, depth=6, n_samples=1)
+          [branch=small]
+            Node(split_feature=doors, prediction=acc, depth=5, n_samples=2, children=['2', '3'])
+            [branch=2]
+              Leaf(prediction=unacc, depth=6, n_samples=1)
+            [branch=3]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+        [branch=vhigh]
+          Node(split_feature=lug_boot, prediction=acc, depth=4, n_samples=7, children=['big', 'med', 'small'])
+          [branch=big]
+            Leaf(prediction=acc, depth=5, n_samples=3)
+          [branch=med]
+            Leaf(prediction=acc, depth=5, n_samples=2)
+          [branch=small]
+            Node(split_feature=doors, prediction=acc, depth=5, n_samples=2, children=['2', '5more'])
+            [branch=2]
+              Leaf(prediction=unacc, depth=6, n_samples=1)
+            [branch=5more]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+      [branch=vhigh]
+        Node(split_feature=maint, prediction=unacc, depth=3, n_samples=33, children=['high', 'low', 'med', 'vhigh'])
+        [branch=high]
+          Leaf(prediction=unacc, depth=4, n_samples=9)
+        [branch=low]
+          Node(split_feature=doors, prediction=acc, depth=4, n_samples=8, children=['2', '3', '4', '5more'])
+          [branch=2]
+            Node(split_feature=lug_boot, prediction=acc, depth=5, n_samples=2, children=['med', 'small'])
+            [branch=med]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+            [branch=small]
+              Leaf(prediction=unacc, depth=6, n_samples=1)
+          [branch=3]
+            Leaf(prediction=acc, depth=5, n_samples=2)
+          [branch=4]
+            Leaf(prediction=acc, depth=5, n_samples=2)
+          [branch=5more]
+            Leaf(prediction=acc, depth=5, n_samples=2)
+        [branch=med]
+          Node(split_feature=lug_boot, prediction=acc, depth=4, n_samples=10, children=['big', 'med', 'small'])
+          [branch=big]
+            Leaf(prediction=acc, depth=5, n_samples=4)
+          [branch=med]
+            Leaf(prediction=acc, depth=5, n_samples=3)
+          [branch=small]
+            Node(split_feature=doors, prediction=acc, depth=5, n_samples=3, children=['2', '3', '5more'])
+            [branch=2]
+              Leaf(prediction=unacc, depth=6, n_samples=1)
+            [branch=3]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+            [branch=5more]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+        [branch=vhigh]
+          Leaf(prediction=unacc, depth=4, n_samples=6)
+  [branch=low]
+    Leaf(prediction=unacc, depth=1, n_samples=353)
+  [branch=med]
+    Node(split_feature=persons, prediction=unacc, depth=1, n_samples=324, children=['2', '4', 'more'])
+    [branch=2]
+      Leaf(prediction=unacc, depth=2, n_samples=104)
+    [branch=4]
+      Node(split_feature=lug_boot, prediction=acc, depth=2, n_samples=113, children=['big', 'med', 'small'])
+      [branch=big]
+        Node(split_feature=maint, prediction=acc, depth=3, n_samples=36, children=['high', 'low', 'med', 'vhigh'])
+        [branch=high]
+          Node(split_feature=buying, prediction=acc, depth=4, n_samples=8, children=['high', 'low', 'med', 'vhigh'])
+          [branch=high]
+            Leaf(prediction=acc, depth=5, n_samples=2)
+          [branch=low]
+            Leaf(prediction=acc, depth=5, n_samples=2)
+          [branch=med]
+            Leaf(prediction=acc, depth=5, n_samples=1)
+          [branch=vhigh]
+            Leaf(prediction=unacc, depth=5, n_samples=3)
+        [branch=low]
+          Node(split_feature=buying, prediction=acc, depth=4, n_samples=10, children=['high', 'low', 'med', 'vhigh'])
+          [branch=high]
+            Leaf(prediction=acc, depth=5, n_samples=2)
+          [branch=low]
+            Leaf(prediction=good, depth=5, n_samples=2)
+          [branch=med]
+            Leaf(prediction=good, depth=5, n_samples=3)
+          [branch=vhigh]
+            Leaf(prediction=acc, depth=5, n_samples=3)
+        [branch=med]
+          Node(split_feature=buying, prediction=acc, depth=4, n_samples=11, children=['high', 'low', 'med', 'vhigh'])
+          [branch=high]
+            Leaf(prediction=acc, depth=5, n_samples=4)
+          [branch=low]
+            Leaf(prediction=good, depth=5, n_samples=2)
+          [branch=med]
+            Leaf(prediction=acc, depth=5, n_samples=3)
+          [branch=vhigh]
+            Leaf(prediction=acc, depth=5, n_samples=2)
+        [branch=vhigh]
+          Node(split_feature=buying, prediction=acc, depth=4, n_samples=7, children=['high', 'low', 'med', 'vhigh'])
+          [branch=high]
+            Leaf(prediction=unacc, depth=5, n_samples=2)
+          [branch=low]
+            Leaf(prediction=acc, depth=5, n_samples=2)
+          [branch=med]
+            Leaf(prediction=acc, depth=5, n_samples=2)
+          [branch=vhigh]
+            Leaf(prediction=unacc, depth=5, n_samples=1)
+      [branch=med]
+        Node(split_feature=buying, prediction=acc, depth=3, n_samples=39, children=['high', 'low', 'med', 'vhigh'])
+        [branch=high]
+          Node(split_feature=doors, prediction=unacc, depth=4, n_samples=7, children=['2', '3', '4', '5more'])
+          [branch=2]
+            Leaf(prediction=unacc, depth=5, n_samples=3)
+          [branch=3]
+            Leaf(prediction=unacc, depth=5, n_samples=1)
+          [branch=4]
+            Node(split_feature=maint, prediction=acc, depth=5, n_samples=2, children=['high', 'vhigh'])
+            [branch=high]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+            [branch=vhigh]
+              Leaf(prediction=unacc, depth=6, n_samples=1)
+          [branch=5more]
+            Leaf(prediction=acc, depth=5, n_samples=1)
+        [branch=low]
+          Node(split_feature=maint, prediction=acc, depth=4, n_samples=12, children=['high', 'low', 'med', 'vhigh'])
+          [branch=high]
+            Leaf(prediction=acc, depth=5, n_samples=3)
+          [branch=low]
+            Node(split_feature=doors, prediction=acc, depth=5, n_samples=4, children=['2', '3', '4', '5more'])
+            [branch=2]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+            [branch=3]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+            [branch=4]
+              Leaf(prediction=good, depth=6, n_samples=1)
+            [branch=5more]
+              Leaf(prediction=good, depth=6, n_samples=1)
+          [branch=med]
+            Leaf(prediction=acc, depth=5, n_samples=1)
+          [branch=vhigh]
+            Node(split_feature=doors, prediction=acc, depth=5, n_samples=4, children=['2', '3', '4', '5more'])
+            [branch=2]
+              Leaf(prediction=unacc, depth=6, n_samples=1)
+            [branch=3]
+              Leaf(prediction=unacc, depth=6, n_samples=1)
+            [branch=4]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+            [branch=5more]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+        [branch=med]
+          Node(split_feature=maint, prediction=acc, depth=4, n_samples=10, children=['high', 'low', 'med', 'vhigh'])
+          [branch=high]
+            Node(split_feature=doors, prediction=acc, depth=5, n_samples=2, children=['3', '4'])
+            [branch=3]
+              Leaf(prediction=unacc, depth=6, n_samples=1)
+            [branch=4]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+          [branch=low]
+            Node(split_feature=doors, prediction=acc, depth=5, n_samples=2, children=['3', '5more'])
+            [branch=3]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+            [branch=5more]
+              Leaf(prediction=good, depth=6, n_samples=1)
+          [branch=med]
+            Leaf(prediction=acc, depth=5, n_samples=3)
+          [branch=vhigh]
+            Node(split_feature=doors, prediction=acc, depth=5, n_samples=3, children=['2', '4', '5more'])
+            [branch=2]
+              Leaf(prediction=unacc, depth=6, n_samples=1)
+            [branch=4]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+            [branch=5more]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+        [branch=vhigh]
+          Leaf(prediction=unacc, depth=4, n_samples=10)
+      [branch=small]
+        Node(split_feature=buying, prediction=unacc, depth=3, n_samples=38, children=['high', 'low', 'med', 'vhigh'])
+        [branch=high]
+          Leaf(prediction=unacc, depth=4, n_samples=10)
+        [branch=low]
+          Node(split_feature=maint, prediction=acc, depth=4, n_samples=8, children=['high', 'low', 'med', 'vhigh'])
+          [branch=high]
+            Leaf(prediction=acc, depth=5, n_samples=1)
+          [branch=low]
+            Leaf(prediction=acc, depth=5, n_samples=2)
+          [branch=med]
+            Leaf(prediction=acc, depth=5, n_samples=3)
+          [branch=vhigh]
+            Leaf(prediction=unacc, depth=5, n_samples=2)
+        [branch=med]
+          Node(split_feature=maint, prediction=unacc, depth=4, n_samples=10, children=['high', 'low', 'med', 'vhigh'])
+          [branch=high]
+            Leaf(prediction=unacc, depth=5, n_samples=4)
+          [branch=low]
+            Leaf(prediction=acc, depth=5, n_samples=2)
+          [branch=med]
+            Leaf(prediction=acc, depth=5, n_samples=2)
+          [branch=vhigh]
+            Leaf(prediction=unacc, depth=5, n_samples=2)
+        [branch=vhigh]
+          Leaf(prediction=unacc, depth=4, n_samples=10)
+    [branch=more]
+      Node(split_feature=lug_boot, prediction=acc, depth=2, n_samples=107, children=['big', 'med', 'small'])
+      [branch=big]
+        Node(split_feature=buying, prediction=acc, depth=3, n_samples=34, children=['high', 'low', 'med', 'vhigh'])
+        [branch=high]
+          Node(split_feature=maint, prediction=acc, depth=4, n_samples=8, children=['high', 'low', 'med', 'vhigh'])
+          [branch=high]
+            Leaf(prediction=acc, depth=5, n_samples=2)
+          [branch=low]
+            Leaf(prediction=acc, depth=5, n_samples=2)
+          [branch=med]
+            Leaf(prediction=acc, depth=5, n_samples=3)
+          [branch=vhigh]
+            Leaf(prediction=unacc, depth=5, n_samples=1)
+        [branch=low]
+          Node(split_feature=maint, prediction=acc, depth=4, n_samples=9, children=['high', 'low', 'med', 'vhigh'])
+          [branch=high]
+            Leaf(prediction=acc, depth=5, n_samples=3)
+          [branch=low]
+            Leaf(prediction=good, depth=5, n_samples=2)
+          [branch=med]
+            Leaf(prediction=good, depth=5, n_samples=2)
+          [branch=vhigh]
+            Leaf(prediction=acc, depth=5, n_samples=2)
+        [branch=med]
+          Node(split_feature=maint, prediction=acc, depth=4, n_samples=10, children=['high', 'low', 'med', 'vhigh'])
+          [branch=high]
+            Leaf(prediction=acc, depth=5, n_samples=4)
+          [branch=low]
+            Leaf(prediction=good, depth=5, n_samples=2)
+          [branch=med]
+            Leaf(prediction=acc, depth=5, n_samples=1)
+          [branch=vhigh]
+            Leaf(prediction=acc, depth=5, n_samples=3)
+        [branch=vhigh]
+          Node(split_feature=maint, prediction=acc, depth=4, n_samples=7, children=['high', 'low', 'med', 'vhigh'])
+          [branch=high]
+            Leaf(prediction=unacc, depth=5, n_samples=2)
+          [branch=low]
+            Leaf(prediction=acc, depth=5, n_samples=2)
+          [branch=med]
+            Leaf(prediction=acc, depth=5, n_samples=2)
+          [branch=vhigh]
+            Leaf(prediction=unacc, depth=5, n_samples=1)
+      [branch=med]
+        Node(split_feature=buying, prediction=acc, depth=3, n_samples=38, children=['high', 'low', 'med', 'vhigh'])
+        [branch=high]
+          Node(split_feature=doors, prediction=acc, depth=4, n_samples=8, children=['2', '3', '5more'])
+          [branch=2]
+            Leaf(prediction=unacc, depth=5, n_samples=3)
+          [branch=3]
+            Leaf(prediction=acc, depth=5, n_samples=3)
+          [branch=5more]
+            Leaf(prediction=acc, depth=5, n_samples=2)
+        [branch=low]
+          Node(split_feature=maint, prediction=acc, depth=4, n_samples=10, children=['high', 'low', 'med', 'vhigh'])
+          [branch=high]
+            Leaf(prediction=acc, depth=5, n_samples=3)
+          [branch=low]
+            Node(split_feature=doors, prediction=acc, depth=5, n_samples=2, children=['2', '3'])
+            [branch=2]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+            [branch=3]
+              Leaf(prediction=good, depth=6, n_samples=1)
+          [branch=med]
+            Node(split_feature=doors, prediction=good, depth=5, n_samples=3, children=['2', '4', '5more'])
+            [branch=2]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+            [branch=4]
+              Leaf(prediction=good, depth=6, n_samples=1)
+            [branch=5more]
+              Leaf(prediction=good, depth=6, n_samples=1)
+          [branch=vhigh]
+            Leaf(prediction=acc, depth=5, n_samples=2)
+        [branch=med]
+          Node(split_feature=doors, prediction=acc, depth=4, n_samples=11, children=['2', '3', '4', '5more'])
+          [branch=2]
+            Node(split_feature=maint, prediction=unacc, depth=5, n_samples=3, children=['high', 'low', 'vhigh'])
+            [branch=high]
+              Leaf(prediction=unacc, depth=6, n_samples=1)
+            [branch=low]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+            [branch=vhigh]
+              Leaf(prediction=unacc, depth=6, n_samples=1)
+          [branch=3]
+            Leaf(prediction=acc, depth=5, n_samples=2)
+          [branch=4]
+            Node(split_feature=maint, prediction=acc, depth=5, n_samples=4, children=['high', 'low', 'med', 'vhigh'])
+            [branch=high]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+            [branch=low]
+              Leaf(prediction=good, depth=6, n_samples=1)
+            [branch=med]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+            [branch=vhigh]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+          [branch=5more]
+            Leaf(prediction=acc, depth=5, n_samples=2)
+        [branch=vhigh]
+          Node(split_feature=maint, prediction=unacc, depth=4, n_samples=9, children=['high', 'low', 'med', 'vhigh'])
+          [branch=high]
+            Leaf(prediction=unacc, depth=5, n_samples=2)
+          [branch=low]
+            Node(split_feature=doors, prediction=acc, depth=5, n_samples=2, children=['2', '5more'])
+            [branch=2]
+              Leaf(prediction=unacc, depth=6, n_samples=1)
+            [branch=5more]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+          [branch=med]
+            Leaf(prediction=acc, depth=5, n_samples=2)
+          [branch=vhigh]
+            Leaf(prediction=unacc, depth=5, n_samples=3)
+      [branch=small]
+        Node(split_feature=buying, prediction=unacc, depth=3, n_samples=35, children=['high', 'low', 'med', 'vhigh'])
+        [branch=high]
+          Leaf(prediction=unacc, depth=4, n_samples=12)
+        [branch=low]
+          Node(split_feature=doors, prediction=unacc, depth=4, n_samples=4, children=['2', '4'])
+          [branch=2]
+            Leaf(prediction=unacc, depth=5, n_samples=2)
+          [branch=4]
+            Node(split_feature=maint, prediction=acc, depth=5, n_samples=2, children=['med', 'vhigh'])
+            [branch=med]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+            [branch=vhigh]
+              Leaf(prediction=unacc, depth=6, n_samples=1)
+        [branch=med]
+          Node(split_feature=doors, prediction=unacc, depth=4, n_samples=9, children=['2', '3', '4', '5more'])
+          [branch=2]
+            Leaf(prediction=unacc, depth=5, n_samples=3)
+          [branch=3]
+            Node(split_feature=maint, prediction=acc, depth=5, n_samples=3, children=['low', 'med', 'vhigh'])
+            [branch=low]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+            [branch=med]
+              Leaf(prediction=acc, depth=6, n_samples=1)
+            [branch=vhigh]
+              Leaf(prediction=unacc, depth=6, n_samples=1)
+          [branch=4]
+            Leaf(prediction=unacc, depth=5, n_samples=2)
+          [branch=5more]
+            Leaf(prediction=acc, depth=5, n_samples=1)
+        [branch=vhigh]
+          Leaf(prediction=unacc, depth=4, n_samples=10)
